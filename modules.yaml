@@ -1,0 +1,71 @@
+access_control:
+  repo: ITV/tf-gcp-data-bigquery
+  path: access_control
+
+dataset:
+  repo: ITV/tf-gcp-data-bigquery
+  path: dataset
+
+external_connection:
+  repo: ITV/tf-gcp-data-bigquery
+  path: external_connection
+
+views:
+  repo: ITV/tf-gcp-data-bigquery
+  path: views
+
+tables:
+  repo: ITV/tf-gcp-data-bigquery
+  path: tables
+
+row_level_access:
+  repo: ITV/tf-gcp-data-bigquery
+  path: row_level_access
+
+bucket:
+  repo: ITV/tf-gcp-data-bucket
+  path: "bucket"
+
+managed_folder:
+  repo: ITV/tf-gcp-data-bucket
+  path: "managed_folder"
+
+managed_folder_access:
+  repo: ITV/tf-gcp-data-bucket
+  path: "managed_folder_access"
+
+object_notifications:
+  repo: ITV/tf-gcp-data-bucket
+  path: "object_notifications"
+
+analytics_hub_listing:
+  repo: ITV/tf-gcp-data-analyticshub
+  path: listing
+
+secrets:
+  repo: ITV/tf-gcp-data-secrets
+  path: ""
+
+subscription:
+  repo: ITV/tf-gcp-data-pubsub
+  path: subscription
+
+topic:
+  repo: ITV/tf-gcp-data-pubsub
+  path: topic
+
+sts_job:
+  repo: ITV/tf-gcp-data-sts_job
+  path: ""
+
+cloudrun_service:
+  repo: ITV/tf-gcp-data-cloudrun
+  path: "service"
+
+cloudrun_job:
+  repo: ITV/tf-gcp-data-cloudrun
+  path: "job"
+
+cloudrun_ingest:
+  repo: ITV/tf-gcp-data-cloudrun_ingest
+  path: ""

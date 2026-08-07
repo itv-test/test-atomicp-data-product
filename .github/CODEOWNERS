@@ -1,0 +1,6 @@
+# Order is important; the last matching pattern takes precedence.
+
+* @ITV/central-data-platform
+
+template/orchestration/ @ITV/cde
+template/data-transformation/ @ITV/cde
